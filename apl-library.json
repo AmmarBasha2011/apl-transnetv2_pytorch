@@ -1,20 +1,20 @@
 {
-  "name": "transnetv2_pytorch",
-  "package": "transnetv2-pytorch",
-  "version": "1.0.0",
-  "title": "مكتبة transnetv2_pytorch — مكتبة tests للغة APL للغة APL",
-  "description": "مكتبة tests للغة APL. كلمات عربية للغة APL تلف حزمة tests.",
-  "entry": "transnetv2_pytorch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "transnetv2-pytorch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "transnetv2_pytorch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-transnetv2_pytorch"
+ "name": "transnetv2_pytorch",
+ "package": "transnetv2-pytorch",
+ "version": "1.0.0",
+ "title": "مكتبة transnetv2_pytorch للغة APL",
+ "description": "مكتبة tests للغة APL. كلمات عربية للغة APL تلف حزمة tests.",
+ "entry": "transnetv2_pytorch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "transnetv2-pytorch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "transnetv2_pytorch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-transnetv2_pytorch"
 }
